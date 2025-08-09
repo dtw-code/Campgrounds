@@ -1,0 +1,65 @@
+<% layout('/layouts/boilerplate') %>
+
+    <div class="row">
+        <h1 class="text-center">Enter Details </h1>
+        <div class="col-6 offset-3">
+            <form method="post" action="http://localhost:3000/campgrounds" novalidate class="validated-form" enctype="multipart/form-data">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name Of Place:</label>
+                    <input type="text" class="form-control" placeholder="Place Name" name="campground[place]" id="name" required>
+                    <div class="invalid-feedback">
+                        Enter Name
+                    </div>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="place" class="form-label">Location</label>
+                    <input type="text" class="form-control" placeholder="Location" id="place"
+                        name="campground[location]" required>
+                    <div class="invalid-feedback">
+                        Enter location
+                    </div>            
+                </div>
+
+                <div class="mb-3">
+                    <label for="formFileMultiple" class="form-label">Images</label>
+                    <input class="form-control" type="file" id="formFileMultiple" name="images" multiple>
+                </div>
+
+
+                <div class="mb-3">
+                     <label for="place" class="form-label">Image</label>
+                    <input type="text" class="form-control" placeholder="Image Url" id="place" name="campground[image]" required>
+                    <div class="invalid-feedback">
+                        Image required
+                    </div>
+                </div>
+
+                <div class="mb-3">   
+                    <label for="price" class="form-label">Price</label>
+                <div class="input-group mb-3">
+                    <span class="input-group-text">$</span>
+                    <input type="text" class="form-control" id="price" aria-label="" placeholder="0" name="campground[price]" required>
+                    <span class="input-group-text">.00</span>
+                    <div class="invalid-feedback">
+                        Enter Price
+                    </div>
+                </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="description" class="form-label">Description</label>
+                    <textarea class="form-control" placeholder="Enter description" id="description" name="campground[description]"
+                        rows="3" required></textarea>
+                    <div class="invalid-feedback">
+                        Enter Description
+                    </div>
+                </div>
+
+
+                <div class="mb-3">
+                    <button class="btn btn-success">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
